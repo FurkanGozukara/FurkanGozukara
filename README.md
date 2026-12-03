@@ -13,7 +13,8 @@ The profile-statistics workflow refreshes them daily; image providers handle the
 <p align="center">
   <strong>Assistant Professor of Computer Engineering at <a href="https://apbs.mersin.edu.tr/profiles_mail/furkangozukara">Mersin University</a></strong><br />
   Generative AI researcher, developer &amp; educator · Founder of <a href="https://www.youtube.com/@SECourses">SECourses</a><br />
-  <sub>Mersin, Türkiye</sub>
+  <sub>Mersin, Türkiye</sub><br />
+  <a href="https://furkangozukara.com/"><strong>furkangozukara.com</strong></a> · every app, video tutorial, playlist and course in one place
 </p>
 
 <p align="center">
@@ -107,6 +108,7 @@ The workflow fetches these public sources once every 24 hours, scheduled for 03:
 
 | What would you like to do? | A good place to begin |
 | :--- | :--- |
+| **See everything in one place** | [furkangozukara.com](https://furkangozukara.com/): every app, video tutorial with chapters and transcript, playlist and [Udemy course](https://furkangozukara.com/courses/) |
 | **Learn practical generative AI** | [AI guides & workflows](https://github.com/FurkanGozukara/Stable-Diffusion) · [SECourses videos](https://www.youtube.com/@SECourses) |
 | **Prepare data and train models** | [Image preparation](https://github.com/FurkanGozukara/Ultimate_Image_Processor_Pro) → [Captioning](https://github.com/FurkanGozukara/Ultimate_Image_Captioner_Pro) → [Musubi training](https://github.com/FurkanGozukara/SECourses_Musubi_Trainer) |
 | **Follow a structured course** | [Generative AI](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall) · [Software Engineering](https://github.com/FurkanGozukara/Software-Engineering-Full-Lecture-2026-2027-Fall) · [Blender](https://github.com/FurkanGozukara/Blender-Full-Tutorial-Lecture-2026-2027) |
@@ -266,7 +268,7 @@ Earlier resources: [Software Engineering CSE307 (2020)](https://github.com/Furka
 
 I welcome academic, open-source, benchmarking, reproducibility, and educational collaborations.
 
-[**YouTube**](https://www.youtube.com/@SECourses) · [**Discord**](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [**Hugging Face**](https://huggingface.co/MonsterMMORPG) · [**LinkedIn**](https://www.linkedin.com/in/furkangozukara/) · [**X**](https://x.com/FurkanGozukara)
+[**Website**](https://furkangozukara.com/) · [**YouTube**](https://www.youtube.com/@SECourses) · [**Discord**](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [**Hugging Face**](https://huggingface.co/MonsterMMORPG) · [**LinkedIn**](https://www.linkedin.com/in/furkangozukara/) · [**X**](https://x.com/FurkanGozukara)
 
 If my work helps you, star a repository, share a tutorial, or contribute a reproducible issue report. You can support ongoing development and education through **[Patreon](https://www.patreon.com/c/SECourses)** or **[GitHub Sponsors](https://github.com/sponsors/FurkanGozukara)**.
 
@@ -275,6 +277,7 @@ If my work helps you, star a repository, share a tutorial, or contribute a repro
 
 | Find me on | Links |
 | :--- | :--- |
+| **Website** | [furkangozukara.com](https://furkangozukara.com/) · [About](https://furkangozukara.com/about/) · [Apps](https://furkangozukara.com/apps/) · [Video tutorials](https://furkangozukara.com/videos/) · [Udemy courses](https://furkangozukara.com/courses/) |
 | **Writing** | [Medium](https://medium.com/@furkangozukara) · [DEV Community](https://dev.to/furkangozukara) · [HackerNoon](https://hackernoon.com/u/secourses) |
 | **Models & creative work** | [Hugging Face](https://huggingface.co/MonsterMMORPG) · [CivitAI](https://civitai.com/user/SECourses) · [DeviantArt](https://www.deviantart.com/monstermmorpg) |
 | **Video** | [YouTube](https://www.youtube.com/@SECourses) · [Rumble](https://rumble.com/c/SECourses) · [BiliBili](https://space.bilibili.com/3494358894512529) |
