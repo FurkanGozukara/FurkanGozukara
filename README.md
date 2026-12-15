@@ -268,7 +268,7 @@ Earlier resources: [Software Engineering CSE307 (2020)](https://github.com/Furka
 
 I welcome academic, open-source, benchmarking, reproducibility, and educational collaborations.
 
-[**Website**](https://furkangozukara.com/) · [**YouTube**](https://www.youtube.com/@SECourses) · [**Discord**](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [**Hugging Face**](https://huggingface.co/MonsterMMORPG) · [**LinkedIn**](https://www.linkedin.com/in/furkangozukara/) · [**X**](https://x.com/FurkanGozukara)
+[**Website**](https://furkangozukara.com/) · [**YouTube**](https://www.youtube.com/@SECourses) · [**Discord**](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [**Telegram**](https://t.me/SECoursesOfficial) · [**Hugging Face**](https://huggingface.co/MonsterMMORPG) · [**LinkedIn**](https://www.linkedin.com/in/furkangozukara/) · [**X**](https://x.com/FurkanGozukara)
 
 If my work helps you, star a repository, share a tutorial, or contribute a reproducible issue report. You can support ongoing development and education through **[Patreon](https://www.patreon.com/c/SECourses)** or **[GitHub Sponsors](https://github.com/sponsors/FurkanGozukara)**.
 
@@ -281,7 +281,7 @@ If my work helps you, star a repository, share a tutorial, or contribute a repro
 | **Writing** | [Medium](https://medium.com/@furkangozukara) · [DEV Community](https://dev.to/furkangozukara) · [HackerNoon](https://hackernoon.com/u/secourses) |
 | **Models & creative work** | [Hugging Face](https://huggingface.co/MonsterMMORPG) · [CivitAI](https://civitai.com/user/SECourses) · [DeviantArt](https://www.deviantart.com/monstermmorpg) |
 | **Video** | [YouTube](https://www.youtube.com/@SECourses) · [Rumble](https://rumble.com/c/SECourses) · [BiliBili](https://space.bilibili.com/3494358894512529) |
-| **Community** | [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [r/SECourses](https://www.reddit.com/r/SECourses/) · [Reddit profile](https://www.reddit.com/user/CeFurkan/) · [Stack Overflow](https://stackoverflow.com/users/310370) |
+| **Community** | [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Telegram](https://t.me/SECoursesOfficial) · [r/SECourses](https://www.reddit.com/r/SECourses/) · [Reddit profile](https://www.reddit.com/user/CeFurkan/) · [Stack Overflow](https://stackoverflow.com/users/310370) |
 | **Social** | [LinkedIn](https://www.linkedin.com/in/furkangozukara/) · [X](https://x.com/FurkanGozukara) · [Mastodon](https://mastodon.social/@furkangozukara) · [Instagram](https://www.instagram.com/gozukarafurkan/) · [Threads](https://www.threads.com/@gozukarafurkan) · [TikTok](https://www.tiktok.com/@gozukarafurkan) · [Facebook](https://www.facebook.com/gozukara) |
 | **Academic** | [Mersin University](https://apbs.mersin.edu.tr/profiles_mail/furkangozukara) · [Google Scholar](https://scholar.google.com/citations?user=_2_KAUsAAAAJ&hl=en) · [ORCID](https://orcid.org/0000-0001-9379-2163) · [Web of Science](https://www.webofscience.com/wos/author/rid/F-4441-2018) |
 | **Support** | [Patreon](https://www.patreon.com/c/SECourses) · [GitHub Sponsors](https://github.com/sponsors/FurkanGozukara) |
