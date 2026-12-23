@@ -1,63 +1,63 @@
 {
-  "generated_at": "2026-12-22T06:49:54Z",
+  "generated_at": "2026-12-23T06:14:09Z",
   "metrics": {
     "academic_articles": {
       "checked_at": "2026-12-22T06:49:54Z",
       "source": "https://apbs.mersin.edu.tr/profiles_mail/furkangozukara",
-      "status": "fresh",
+      "status": "stale",
       "value": 11
     },
     "dev_posts": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://dev.to/furkangozukara",
       "status": "fresh",
-      "value": 682
+      "value": 686
     },
     "discord_members": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "precision": "approximate",
       "source": "https://discord.com/servers/software-engineering-courses-secourses-772774097734074388",
       "status": "fresh",
-      "value": 12014
+      "value": 12015
     },
     "github_followers": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://api.github.com/users/FurkanGozukara",
       "status": "fresh",
       "value": 1258
     },
     "github_repos": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://api.github.com/users/FurkanGozukara",
       "status": "fresh",
       "value": 273
     },
     "hf_models": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://huggingface.co/MonsterMMORPG",
       "status": "fresh",
       "value": 87
     },
     "hub_forks": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://api.github.com/repos/FurkanGozukara/Stable-Diffusion",
       "status": "fresh",
       "value": 376
     },
     "hub_stars": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://api.github.com/repos/FurkanGozukara/Stable-Diffusion",
       "status": "fresh",
-      "value": 2800
+      "value": 2801
     },
     "wan_downloads": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://huggingface.co/MonsterMMORPG/Wan_GGUF",
       "status": "fresh",
-      "value": 70793
+      "value": 70905
     },
     "youtube_subscribers": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "display": "54.2K",
       "precision": "rounded",
       "source": "https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en",
@@ -65,16 +65,16 @@
       "value": 54200
     },
     "youtube_videos": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en",
       "status": "fresh",
-      "value": 530
+      "value": 531
     },
     "youtube_views": {
-      "checked_at": "2026-12-22T06:49:54Z",
+      "checked_at": "2026-12-23T06:14:09Z",
       "source": "https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en",
       "status": "fresh",
-      "value": 5564044
+      "value": 5566209
     }
   },
   "schema_version": 1,
@@ -83,7 +83,7 @@
     "discord": "ok",
     "github": "ok",
     "huggingface": "ok",
-    "university": "ok",
+    "university": "unavailable",
     "youtube": "ok"
   }
 }
