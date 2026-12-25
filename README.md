@@ -35,7 +35,7 @@ The profile-statistics workflow refreshes them daily; image providers handle the
 </p>
 
 <p align="center">
-  <a href="#statistics">Statistics</a> · <a href="#featured-projects">Projects</a> · <a href="#courses">2026–2027 courses</a> · <a href="#toolbox">Toolbox</a> · <a href="#research">Research</a> · <a href="#connect">Connect</a>
+  <a href="#statistics">Statistics</a> · <a href="#latest-tutorials">Latest tutorials</a> · <a href="#featured-projects">Projects</a> · <a href="#courses">2026–2027 courses</a> · <a href="#toolbox">Toolbox</a> · <a href="#research">Research</a> · <a href="#connect">Connect</a>
 </p>
 
 <a id="statistics"></a>
@@ -114,6 +114,33 @@ The workflow fetches these public sources once every 24 hours, scheduled for 03:
 | **Follow a structured course** | [Generative AI](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall) · [Software Engineering](https://github.com/FurkanGozukara/Software-Engineering-Full-Lecture-2026-2027-Fall) · [Blender](https://github.com/FurkanGozukara/Blender-Full-Tutorial-Lecture-2026-2027) |
 | **Explore my academic work** | [Publications & research materials](https://github.com/FurkanGozukara/Research-Articles) · [Google Scholar](https://scholar.google.com/citations?user=_2_KAUsAAAAJ&hl=en) |
 
+<a id="latest-tutorials"></a>
+
+## Latest tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><img src="https://img.youtube.com/vi/nxsCBTcCVp4/maxresdefault.jpg" width="100%" alt="Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows"></a><br><a href="https://www.youtube.com/watch?v=nxsCBTcCVp4"><b>Open a Preset, Press Run: Your First FLUX 3 Klein Image in ComfyUI on Windows</b></a><br><a href="https://furkangozukara.com/videos/comfyui-for-beginners-install-it-then-create-and-edit-ai-images-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=0HmIeeI1iBo"><img src="https://img.youtube.com/vi/0HmIeeI1iBo/maxresdefault.jpg" width="100%" alt="SwarmUI Complete AI Studio: 4 MP Images, One-Prompt Edits, H3 Video, Lip Sync and Genjutsu"></a><br><a href="https://www.youtube.com/watch?v=0HmIeeI1iBo"><b>SwarmUI Complete AI Studio: 4 MP Images, One-Prompt Edits, H3 Video, Lip Sync and Genjutsu</b></a><br><a href="https://furkangozukara.com/videos/turn-your-pc-into-a-complete-ai-studio-images-video-with-sound-lip/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><img src="https://img.youtube.com/vi/B9vpgY5p-3o/maxresdefault.jpg" width="100%" alt="The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes"></a><br><a href="https://www.youtube.com/watch?v=B9vpgY5p-3o"><b>The Complete AI Video Upscaling Guide: 9 Engines, DLSS 5, Chains and Whole Movies in 65 Minutes</b></a><br><a href="https://furkangozukara.com/videos/turn-small-blurry-videos-into-sharp-4k-on-your-own-gpu-relayvsr-is/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=gwpUtV7rCbM"><img src="https://img.youtube.com/vi/gwpUtV7rCbM/maxresdefault.jpg" width="100%" alt="Cut Out Hair Strand by Strand: AI Background Remover for Photos and Video, Green Screen and Mocap"></a><br><a href="https://www.youtube.com/watch?v=gwpUtV7rCbM"><b>Cut Out Hair Strand by Strand: AI Background Remover for Photos and Video, Green Screen and Mocap</b></a><br><a href="https://furkangozukara.com/videos/how-to-remove-backgrounds-key-green-screen-mask-objects-and-capture/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=NMpPYpA0Vso"><img src="https://img.youtube.com/vi/NMpPYpA0Vso/maxresdefault.jpg" width="100%" alt="Your Selfies Become Your AI Model: Train Krea 2 on Your Face With Musubi Trainer"></a><br><a href="https://www.youtube.com/watch?v=NMpPYpA0Vso"><b>Your Selfies Become Your AI Model: Train Krea 2 on Your Face With Musubi Trainer</b></a><br><a href="https://furkangozukara.com/videos/my-phone-selfie-vs-my-ai-photo-train-your-own-krea-2-model-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><img src="https://img.youtube.com/vi/ivppvgjqAtg/maxresdefault.jpg" width="100%" alt="Speak 600+ Languages with a Cloned AI Voice: Ultimate TTS and OmniVoice on Windows"></a><br><a href="https://www.youtube.com/watch?v=ivppvgjqAtg"><b>Speak 600+ Languages with a Cloned AI Voice: Ultimate TTS and OmniVoice on Windows</b></a><br><a href="https://furkangozukara.com/videos/i-trained-my-own-ai-voice-on-my-pc-and-users-rate-it-above-elevenlabs/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+| Where | What you find there |
+| :--- | :--- |
+| **[YouTube](https://www.youtube.com/@SECourses)** | Full video tutorials for ComfyUI, SwarmUI, AI video, upscaling, LoRA training, voice and music, plus three free 14-lecture courses |
+| **[Patreon](https://www.patreon.com/c/SECourses)** | 1-click installers, presets, apps and updates: [ComfyUI installer](https://www.patreon.com/posts/105023709), [SwarmUI installer and model downloader](https://www.patreon.com/posts/114517862), [Upscaler Pro](https://www.patreon.com/posts/150202809), [Cutout Studio](https://www.patreon.com/posts/121679760), [Musubi Tuner app](https://www.patreon.com/posts/137551634) |
+| **[furkangozukara.com](https://furkangozukara.com/)** | Written guides and measurements: [best local AI image model](https://furkangozukara.com/guides/best-local-ai-image-model/), [best local AI video model](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/), [RTX 5090 vs 4090 vs 3090 Ti speeds](https://furkangozukara.com/guides/gpu-benchmarks-rtx-5090-4090-3090-ai-speeds/), [SwarmUI vs ComfyUI](https://furkangozukara.com/guides/swarmui-vs-comfyui/) |
+
+Questions about my apps, courses or a project? Write to me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
 <a id="featured-projects"></a>
 
 ## Featured projects & tools
@@ -180,6 +207,19 @@ Structured courses with companion files, examples, and practical exercises. New 
 | **[Generative AI Tools & Techniques](https://github.com/FurkanGozukara/Generative-AI-Tools-And-Tecniques-2026-2027-Fall)** | Local setup, ComfyUI workflows, image editing, composition control, and a roadmap into training and multimodal generation. |
 | **[Software Engineering](https://github.com/FurkanGozukara/Software-Engineering-Full-Lecture-2026-2027-Fall)** | Interactive lecture decks and printable notes, with a worked example connecting requirements, design decisions, and reliable software. |
 | **[Blender](https://github.com/FurkanGozukara/Blender-Full-Tutorial-Lecture-2026-2027)** | Build the Lumen Field Station through modeling, materials, and rendering, with project files and checkpoints for each released lecture. |
+
+All lectures are free to watch, with written notes and transcripts on the course pages: [Generative AI](https://furkangozukara.com/playlists/generative-ai-full-course-comfyui-tutorial-for-image-video-audio-3d/) · [Software Engineering](https://furkangozukara.com/playlists/software-engineering-full-course-requirements-design-testing-delivery/) · [Blender](https://furkangozukara.com/playlists/blender-full-course-3d-modeling-materials-rendering-animation-14/)
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=KgUhPAOjagI"><img src="https://img.youtube.com/vi/KgUhPAOjagI/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch"></a><br><a href="https://www.youtube.com/watch?v=KgUhPAOjagI"><b>Generative AI Full Course - Lecture 1: Make AI Images on Your Own PC Starting From Scratch</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-1-from-a-fresh-windows-pc-to-your/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=36YhAfCZrB4"><img src="https://img.youtube.com/vi/36YhAfCZrB4/maxresdefault.jpg" width="100%" alt="The Software Lifecycle Behind a Room Booking | Software Engineering Full Course, Lecture 1"></a><br><a href="https://www.youtube.com/watch?v=36YhAfCZrB4"><b>The Software Lifecycle Behind a Room Booking | Software Engineering Full Course, Lecture 1</b></a><br><a href="https://furkangozukara.com/videos/software-engineering-tutorial-full-course-lecture-1-build-software/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Sk-4ol8IvQc"><img src="https://img.youtube.com/vi/Sk-4ol8IvQc/maxresdefault.jpg" width="100%" alt="Blender Full Course: Make Your First 3D Scene From Simple Shapes | Lecture 1"></a><br><a href="https://www.youtube.com/watch?v=Sk-4ol8IvQc"><b>Blender Full Course: Make Your First 3D Scene From Simple Shapes | Lecture 1</b></a><br><a href="https://furkangozukara.com/videos/blender-full-course-lecture-1-beginner-tutorial-for-modeling/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=otXnM0u6m-s"><img src="https://img.youtube.com/vi/otXnM0u6m-s/maxresdefault.jpg" width="100%" alt="Generative AI Full Course - Lecture 14: Consistent Character AI Video: One Image, Three Shots, Qwen"></a><br><a href="https://www.youtube.com/watch?v=otXnM0u6m-s"><b>Generative AI Full Course - Lecture 14: Consistent Character AI Video: One Image, Three Shots, Qwen</b></a><br><a href="https://furkangozukara.com/videos/generative-ai-full-course-lecture-14-consistent-character-ai-video/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
 
 [**Watch the lessons on YouTube →**](https://www.youtube.com/@SECourses)
 
@@ -302,4 +342,3 @@ If my work helps you, star a repository, share a tutorial, or contribute a repro
   <strong>Research carefully. Benchmark fairly. Document everything.</strong><br />
   <sub>Make advanced technology accessible.</sub>
 </p>
-
