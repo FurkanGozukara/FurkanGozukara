@@ -46,29 +46,29 @@ The profile-statistics workflow refreshes them daily; image providers handle the
 
 <p align="center">
   <picture>
-    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/FurkanGozukara/FurkanGozukara/main/assets/stats-dashboard-mobile.svg?v=51a53276bf2d" />
-    <img src="https://raw.githubusercontent.com/FurkanGozukara/FurkanGozukara/main/assets/stats-dashboard.svg?v=51a53276bf2d" width="100%" alt="YouTube subscribers: 54.3K (rounded by source); Total YouTube channel views: 5,588,229; Discord members: ≈ 12,014; Public GitHub repositories: 273; Stable-Diffusion hub stars: 2,800; Hugging Face model repositories: 87; Wan_GGUF downloads in the last month: 96,215; Published DEV posts: 710; University-listed academic articles: 11" />
+    <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/FurkanGozukara/FurkanGozukara/main/assets/stats-dashboard-mobile.svg?v=fe90af2c9597" />
+    <img src="https://raw.githubusercontent.com/FurkanGozukara/FurkanGozukara/main/assets/stats-dashboard.svg?v=fe90af2c9597" width="100%" alt="YouTube subscribers: 54.3K (rounded by source); Total YouTube channel views: 5,590,542; Discord members: ≈ 12,009; Public GitHub repositories: 273; Stable-Diffusion hub stars: 2,800; Hugging Face model repositories: 87; Wan_GGUF downloads in the last month: 97,987; Published DEV posts: 715; University-listed academic articles: 11" />
   </picture>
 </p>
 
-**Automatically refreshed daily** · Last run: **31 Dec 2026 · 09:46 TRT** · [Refresh status / run now](https://github.com/FurkanGozukara/FurkanGozukara/actions/workflows/update-profile-stats.yml)
+**Automatically refreshed daily** · Last run: **01 Jan 2027 · 10:12 TRT** · [Refresh status / run now](https://github.com/FurkanGozukara/FurkanGozukara/actions/workflows/update-profile-stats.yml)
 
 <details>
 <summary><strong>Statistics sources, exact figures & last successful checks</strong></summary>
 
 | Metric | Public figure | Last successful check (Türkiye) | Status | Source |
 | :--- | ---: | :--- | :--- | :--- |
-| YouTube subscribers | 54.3K (rounded by source) | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en) |
-| Published YouTube videos | 539 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en) |
-| Total YouTube channel views | 5,588,229 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en) |
-| Discord members | ≈ 12,014 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) |
-| Public GitHub repositories | 273 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://api.github.com/users/FurkanGozukara) |
-| GitHub followers | 1,262 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://api.github.com/users/FurkanGozukara) |
-| Stable-Diffusion hub stars | 2,800 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://api.github.com/repos/FurkanGozukara/Stable-Diffusion) |
-| Stable-Diffusion hub forks | 377 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://api.github.com/repos/FurkanGozukara/Stable-Diffusion) |
-| Hugging Face model repositories | 87 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://huggingface.co/MonsterMMORPG) |
-| Wan_GGUF downloads in the last month | 96,215 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://huggingface.co/MonsterMMORPG/Wan_GGUF) |
-| Published DEV posts | 710 | 31 Dec 2026 · 09:46 TRT | Updated | [Public source](https://dev.to/furkangozukara) |
+| YouTube subscribers | 54.3K (rounded by source) | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en) |
+| Published YouTube videos | 540 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en) |
+| Total YouTube channel views | 5,590,542 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://www.youtube.com/channel/UCKzrgTDEZjOolJAshjgvSKw/about?hl=en) |
+| Discord members | ≈ 12,009 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) |
+| Public GitHub repositories | 273 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://api.github.com/users/FurkanGozukara) |
+| GitHub followers | 1,262 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://api.github.com/users/FurkanGozukara) |
+| Stable-Diffusion hub stars | 2,800 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://api.github.com/repos/FurkanGozukara/Stable-Diffusion) |
+| Stable-Diffusion hub forks | 377 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://api.github.com/repos/FurkanGozukara/Stable-Diffusion) |
+| Hugging Face model repositories | 87 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://huggingface.co/MonsterMMORPG) |
+| Wan_GGUF downloads in the last month | 97,987 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://huggingface.co/MonsterMMORPG/Wan_GGUF) |
+| Published DEV posts | 715 | 01 Jan 2027 · 10:12 TRT | Updated | [Public source](https://dev.to/furkangozukara) |
 | University-listed academic articles | 11 | 22 Dec 2026 · 09:49 TRT | Awaiting refresh; last valid value | [Public source](https://apbs.mersin.edu.tr/profiles_mail/furkangozukara) |
 
 YouTube subscriber counts are rounded by YouTube. Discord membership is approximate. Wan_GGUF downloads cover that model repository’s rolling monthly window. Academic articles are those listed in the university record.
